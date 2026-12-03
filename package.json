@@ -1,0 +1,13 @@
+{
+  "name": "world-front-page-20261203",
+  "private": true,
+  "type": "module",
+  "description": "A make.fun entry: 3 December 2026's world news as one drawn front page",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node main.ts",
+    "test": "node test/run.js"
+  }
+}
