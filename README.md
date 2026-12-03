@@ -25,8 +25,8 @@ the two that move structures.
 | 1 | Europe · War | Russian strikes batter Kyiv: 25 killed, the German embassy damaged, NATO warning the war may spread |
 | 2 | Mideast · Energy | Iran vows to hit Gulf oil hubs while the US blockade of Hormuz bites and oil slips |
 | 3 | Asia · Chips | Congress presses Nvidia's chief on chips that reached China despite export curbs |
-| 4 | US · Markets | The 10-year Treasury yield holds above 5% as the Fed signals no cuts soon |
-| 5 | Climate | Global average temperature passes 2 °C above pre-industrial for a twelve-day streak |
+| 4 | US · Markets | The 10-year Treasury yield stays above 5% while traders wait on the jobs report |
+| 5 | Climate | Global average temperature runs above 2 °C pre-industrial for nearly two weeks, with no modern precedent |
 | 6 | Israel · Vote | Eisenkot strikes coalition deals to replace Netanyahu, with a vote days away |
 
 A two-line strap under the date carries what does not fit the six: the migrant boat off Mauritania,

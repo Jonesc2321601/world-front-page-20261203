@@ -622,14 +622,14 @@ const stories: Story[] = [
   },
   {
     kicker: 'US · MARKETS',
-    headline: 'US 10-YEAR YIELD TOPS 5%',
-    deck: 'FED SEES NO CUTS SOON',
+    headline: 'US 10-YEAR YIELD STAYS ABOVE 5%',
+    deck: 'TRADERS AWAIT JOBS DATA',
     draw: picYields,
   },
   {
     kicker: 'CLIMATE',
     headline: 'WORLD PASSES 2C WARMING MARK',
-    deck: '12-DAY STREAK, NO PRECEDENT',
+    deck: 'NEARLY TWO WEEKS, NO PRECEDENT',
     draw: picClimate,
   },
   {
